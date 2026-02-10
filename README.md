@@ -1,13 +1,13 @@
-# Business Card 🪪
+# Simple Landing Page 🚀
 
-A responsive Simple Landign Page built with **HTML5** and **CSS3**, designed to present personal and professional information in a clean, modern layout.
+A responsive landing page built with **HTML5** and **CSS3**, designed to showcase a product or service with a clean, modern layout.
 
 This project is part of my frontend practice roadmap, focused on building reusable UI components and improving CSS architecture.
 
 
 ## 📌 Features
 
-- Clean and professional business card layout
+- Clean and professional layout
 - Responsive design
 - Custom typography
 - Minimal and modern UI
@@ -26,7 +26,7 @@ This project is part of my frontend practice roadmap, focused on building reusab
 ## 📂 Project Structure
 
 ```
-02-business-card/
+03-simple-landing-page/
 │
 ├── css/
 │ └── style.css
