@@ -56,7 +56,54 @@ main {
 }
 
 .main-content {
-    min-width: 95%;
+    max-width: 95%;
     height: 90%;
-    background: #dfdfdf10;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    align-items: center;
+    padding: 1%;
+}
+
+/* Information container */
+
+.main-content .content-info {
+    display: block;
+    padding: 0 20px;
+}
+
+.info-head .head-title {
+    font-size: 7rem;
+    font-weight: bold;
+    color: #f2f2f2;
+}
+
+.info-text .text-description {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #f2f2f2;
+}
+
+.info-button {
+    text-align: center;
+    padding: 25px;
+}
+
+.info-button a {
+    padding: 15px 40px;
+    background: #0087b3;
+    border-radius: 50px;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #f2f2f2;
+    transition: all 0.3s ease;
+}
+
+.info-button a:hover{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+}
+
+.main-content .content-img {
+    justify-self: center;
+    filter: drop-shadow(30px 30px 30px #003140);
 }
